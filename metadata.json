@@ -1,0 +1,6 @@
+{
+  "name": "AMK",
+  "description": "An interactive English learning application for Arabic-speaking beginner learners (CEFR A1) featuring word-tracking, dual-language translation support, and interactive AI conversations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
